@@ -72,7 +72,7 @@ const campingGeras: CampsiteConfig = {
       {
         title: "Stellplätze mit Strom",
         text: "Wir haben die Plätze reduziert, damit große Einheiten Raum finden — Strom liegt an jedem Stellplatz an.",
-        image: { src: `${IMG}/feature-stellplaetze.webp`, alt: "Großzügige Stellplätze auf grüner Wiese am Platz" },
+        image: { src: `${IMG}/feature-stellplaetze.webp`, alt: "Zeltplätze auf der Wiese direkt am Edlersee" },
       },
       {
         title: "Großes Sanitärgebäude",
@@ -111,7 +111,7 @@ const campingGeras: CampsiteConfig = {
         name: "Haus am See",
         kind: "Mobilheim · 50 m² · bis 4 Personen",
         text: "Gehobenes Mobile Home mit Schlafzimmer, Kinderzimmer, Küche, Bad und 26 m² Terrasse zum Natur genießen.",
-        image: { src: `${IMG}/mobilheim-haus-am-see.webp`, alt: "Mobilheim Haus am See mit Terrasse bei Camping Edlersee Geras" },
+        image: { src: `${IMG}/mobilheim-haus-am-see.webp`, alt: "Mobilheim Haus am See mit Terrasse und Hängematte bei Camping Edlersee Geras" },
         priceFrom: 120,
         features: ["50 m² für 4 Personen", "Klimaanlage & Geschirrspüler", "26 m² Terrasse", "Leihgriller gratis"],
       },
@@ -160,7 +160,7 @@ const campingGeras: CampsiteConfig = {
       {
         title: "Rund um den Edlersee",
         text: "Ein Rundweg führt ums Wasser, geangelt wird auch — und für Geocacher liegen 30 Caches am Edlersee.",
-        image: { src: `${IMG}/aktiv-edlersee.webp`, alt: "Liegewiese und Ufer am Edlersee" },
+        image: { src: `${IMG}/aktiv-edlersee.webp`, alt: "Edlersee im Herbst — Rundweg ums Wasser und Angeln am Edlersee" },
       },
       {
         title: "Stift Geras",
@@ -196,10 +196,10 @@ const campingGeras: CampsiteConfig = {
     tag: "April bis Oktober",
     moreCount: 24,
     images: [
-      { src: `${IMG}/galerie-liegestuehle.webp`, alt: "Liegestühle auf der Wiese am Edlersee" },
+      { src: `${IMG}/galerie-liegestuehle.webp`, alt: "Entspannen auf der Wiese mit Blick auf den Edlersee" },
       { src: `${IMG}/galerie-campingfass-innen.webp`, alt: "Gemütliche Schlafkoje im Campingfass" },
       { src: `${IMG}/galerie-wohnzimmer.webp`, alt: "Heller Wohnraum im Mobilheim Haus am See" },
-      { src: `${IMG}/galerie-village.webp`, alt: "Mobile Homes im Village von Camping Edlersee Geras" },
+      { src: `${IMG}/galerie-village.webp`, alt: "Mobile Homes im Village von Camping Edlersee Geras unter blauem Himmel" },
     ],
   },
 
